@@ -1,0 +1,14 @@
+/Users/daniyar/Documents/First-Java-CRUD-REST/src/main/java/com/example/customerapp/CustomerManagementApplication.java
+/Users/daniyar/Documents/First-Java-CRUD-REST/src/main/java/com/example/customerapp/controller/ApplicationInfoController.java
+/Users/daniyar/Documents/First-Java-CRUD-REST/src/main/java/com/example/customerapp/controller/CustomerController.java
+/Users/daniyar/Documents/First-Java-CRUD-REST/src/main/java/com/example/customerapp/controller/CustomerStatisticsController.java
+/Users/daniyar/Documents/First-Java-CRUD-REST/src/main/java/com/example/customerapp/dto/ApiError.java
+/Users/daniyar/Documents/First-Java-CRUD-REST/src/main/java/com/example/customerapp/dto/ApplicationInfo.java
+/Users/daniyar/Documents/First-Java-CRUD-REST/src/main/java/com/example/customerapp/dto/CustomerRequest.java
+/Users/daniyar/Documents/First-Java-CRUD-REST/src/main/java/com/example/customerapp/dto/CustomerResponse.java
+/Users/daniyar/Documents/First-Java-CRUD-REST/src/main/java/com/example/customerapp/dto/CustomerStatistics.java
+/Users/daniyar/Documents/First-Java-CRUD-REST/src/main/java/com/example/customerapp/entity/Customer.java
+/Users/daniyar/Documents/First-Java-CRUD-REST/src/main/java/com/example/customerapp/exception/CustomerNotFoundException.java
+/Users/daniyar/Documents/First-Java-CRUD-REST/src/main/java/com/example/customerapp/exception/GlobalExceptionHandler.java
+/Users/daniyar/Documents/First-Java-CRUD-REST/src/main/java/com/example/customerapp/repository/CustomerRepository.java
+/Users/daniyar/Documents/First-Java-CRUD-REST/src/main/java/com/example/customerapp/service/CustomerService.java
