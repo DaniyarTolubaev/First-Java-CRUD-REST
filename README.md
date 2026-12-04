@@ -205,8 +205,8 @@ Suggested collaboration workflow:
 
 Merged Pull Request URLs:
 
-- Student 73588: **[Add merged Pull Request URL here]**
-- Partner: **[Add merged Pull Request URL here]**
+- Student 73588: **https://github.com/DaniyarTolubaev/First-Java-CRUD-REST/pull/1?utm_source=chatgpt.com**
+- Partner: **https://github.com/vistula-team-project-73495/First-Java-CRUD-REST/pull/1?utm_source=chatgpt.com**
 
 ## Project structure
 
