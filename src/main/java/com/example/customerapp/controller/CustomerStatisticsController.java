@@ -17,7 +17,7 @@ public class CustomerStatisticsController {
 
     public CustomerStatisticsController(
             CustomerService customerService,
-            @Value("${app.contributor-student-id:PARTNER_STUDENT_ID}") String contributorStudentId) {
+            @Value("${app.contributor-student-id:73495}") String contributorStudentId) {
         this.customerService = customerService;
         this.contributorStudentId = contributorStudentId;
     }

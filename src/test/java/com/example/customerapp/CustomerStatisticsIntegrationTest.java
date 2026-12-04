@@ -3,6 +3,7 @@ package com.example.customerapp;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.delete;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.content;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
@@ -34,11 +35,27 @@ class CustomerStatisticsIntegrationTest {
     }
 
     @Test
-    void returnsCurrentCustomerCountAndConfiguredContributorId() throws Exception {
+    void returnsFiveCustomersAndContributorIdInStatisticsResponse() throws Exception {
+        customerRepository.save(new Customer("Three", "Example", "three@example.com"));
+        customerRepository.save(new Customer("Four", "Example", "four@example.com"));
+        customerRepository.save(new Customer("Five", "Example", "five@example.com"));
+
         mockMvc.perform(get("/api/customers/statistics"))
                 .andExpect(status().isOk())
-                .andExpect(jsonPath("$.totalCustomers").value(2))
-                .andExpect(jsonPath("$.contributorStudentId").value("73495"));
+                .andExpect(content().json("""
+                        {"totalCustomers":5,"contributorStudentId":"73495"}
+                        """, true));
+    }
+
+    @Test
+    void returnsZeroWhenThereAreNoCustomers() throws Exception {
+        customerRepository.deleteAll();
+
+        mockMvc.perform(get("/api/customers/statistics"))
+                .andExpect(status().isOk())
+                .andExpect(content().json("""
+                        {"totalCustomers":0,"contributorStudentId":"73495"}
+                        """, true));
     }
 
     @Test
